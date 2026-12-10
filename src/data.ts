@@ -21,6 +21,14 @@ export const experience = [
     tags: ['React', 'Next.js', 'Node.js', 'MSSQL'],
   },
   {
+    period: 'Freelance · Ongoing',
+    company: 'Independent Projects',
+    role: 'Full Stack Developer',
+    blurb:
+      'Design and build complete products for travel, property and retail clients: booking engines with live flight APIs, agency CRM/ERP suites, rental management and cloud billing, wired to payments, maps, messaging and auth.',
+    tags: ['React', 'Node.js', 'Stripe', 'Razorpay', 'Redis'],
+  },
+  {
     period: 'Jun 2022 — Jul 2025',
     company: 'Stunntech Innovations',
     role: 'Software Engineer',
@@ -33,6 +41,13 @@ export const experience = [
 export type Project = { name: string; desc: string; org: string; link?: string }
 
 export const projects: Project[] = [
+  { name: 'Voibee Holidays', desc: 'Flight, hotel and holiday package booking', org: 'Freelance' },
+  { name: 'Travel Portal', desc: 'CRM, ERP, LMS and booking engine for travel agencies', org: 'Freelance' },
+  { name: 'Hayya', desc: 'Qatar holiday package booking engine', org: 'Freelance' },
+  { name: 'Rentities', desc: 'Rental property management app', org: 'Freelance' },
+  { name: 'Retail Shop Billing', desc: 'Cloud billing and inventory for retail stores', org: 'Freelance' },
+  { name: 'Event Finance Manager', desc: 'Budgeting and expense tracking for events', org: 'Freelance' },
+  { name: 'Art Fest Manager', desc: 'Arts festival competition management', org: 'Freelance' },
   { name: 'Dell RMN App', desc: 'Retail media network platform', org: 'Hash Connect' },
   { name: 'Dell Web App', desc: 'Enterprise web application', org: 'Hash Connect' },
   { name: 'Acer RMN App', desc: 'Retail media network platform', org: 'Hash Connect' },
@@ -63,9 +78,30 @@ export const skills = [
     items: ['React.js', 'Angular', 'Next.js', 'Remix', 'Electron', 'TypeScript', 'JavaScript', 'HTML', 'CSS'],
   },
   { title: 'Backend', items: ['Node.js', 'Express.js', 'Next.js', 'Remix'] },
-  { title: 'Data', items: ['MongoDB', 'Microsoft SQL Server'] },
-  { title: 'Cloud & Tools', items: ['AWS', 'Vercel', 'Git', 'Jenkins', 'Postman', 'Swagger'] },
-  { title: 'AI-native workflow', items: ['Claude Code', 'Antigravity', 'Codex'] },
+  { title: 'Data', items: ['MongoDB', 'Microsoft SQL Server', 'Redis'] },
+  {
+    title: 'Cloud & Tools',
+    items: ['AWS', 'Azure', 'Google Cloud', 'Firebase', 'Cloudflare', 'Vercel', 'Git', 'Jenkins', 'Postman', 'Swagger'],
+  },
+  { title: 'AI-native workflow', items: ['Claude Code', 'Antigravity', 'Codex', 'Gemini AI Studio'] },
+  {
+    title: 'Third-party integrations',
+    items: [
+      'Stripe',
+      'Razorpay',
+      'Benzy flight API',
+      'Google Maps',
+      'Google Business Profile',
+      'Gemini API',
+      'Firebase Auth',
+      'AWS Cognito',
+      'Auth0',
+      'WhatsApp API',
+      'Email & SMS gateways',
+      'Cloudinary',
+      'AWS S3',
+    ],
+  },
 ]
 
 export const marquee = [
@@ -78,6 +114,11 @@ export const marquee = [
   'Express',
   'Remix',
   'Electron',
+  'Redis',
+  'Stripe',
+  'Razorpay',
+  'Firebase',
+  'Cloudflare',
   'AWS',
   'Claude Code',
 ]

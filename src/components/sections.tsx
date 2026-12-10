@@ -221,7 +221,7 @@ export function Hero() {
       >
         <RotatingRole />
         <p style={{ color: 'var(--ink-dim)', lineHeight: 1.6, margin: 0, fontSize: '1.05rem' }}>
-          Four years crafting web apps for global brands like Dell, Acer and Britannia. Based in{' '}
+          Four years crafting web apps for global brands like Dell, Acer and Britannia, plus travel booking engines and SaaS for freelance clients. Based in{' '}
           {profile.location}.
         </p>
         <div className="hero-bottom">
@@ -277,7 +277,7 @@ export function About() {
               <span className="mono">Years building</span>
             </div>
             <div className="stat">
-              <Counter to={17} suffix="+" />
+              <Counter to={24} suffix="+" />
               <span className="mono">Products shipped</span>
             </div>
             <div className="stat">
@@ -360,7 +360,7 @@ const palettes = [
 ]
 
 export function Projects() {
-  const orgs = ['All', 'Hash Connect', 'Stunntech', 'Academic']
+  const orgs = ['All', 'Freelance', 'Hash Connect', 'Stunntech', 'Academic']
   const [filter, setFilter] = useState('All')
   const [hovered, setHovered] = useState<number | null>(null)
   const list = useMemo(

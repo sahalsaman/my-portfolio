@@ -847,6 +847,10 @@ section {
 .card:nth-child(5) .mono {
   color: rgba(14, 12, 10, 0.7);
 }
+.card:nth-child(6) {
+  grid-column: span 6;
+  min-height: 0;
+}
 @media (max-width: 900px) {
   .bento {
     grid-template-columns: 1fr 1fr;
@@ -854,7 +858,8 @@ section {
   .card:nth-child(n) {
     grid-column: span 1;
   }
-  .card:nth-child(1) {
+  .card:nth-child(1),
+  .card:nth-child(6) {
     grid-column: span 2;
   }
 }
